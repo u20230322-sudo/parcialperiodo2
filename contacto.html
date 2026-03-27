@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Helen Kor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navigation">
+        <a href="index.html">← Regresar al Inicio</a>
+    </nav>
+
+    <main class="container">
+        <h1 class="page-title">Contacto</h1>
+        
+        <p class="contact-intro">¿Tienes un proyecto en mente? Cuéntame los detalles y me pondré en contacto contigo a la brevedad.</p>
+
+        <section class="form-container">
+            <form action="#">
+                <div class="form-group">Nombre Completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Helen Kor" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="6" placeholder="Cuéntame sobre tu idea..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>

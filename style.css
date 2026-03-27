@@ -1,0 +1,409 @@
+/* Configuración General */
+body {
+    font-family: 'Inter', sans-serif; /* Tipografía limpia para párrafos */
+    background-color: #f6e0ec;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Encabezado e Imagen */
+.main-header {
+    text-align: center;
+    padding: 60px 0 20px;
+}
+
+.profile-img {
+    width: 180px; /* Puedes ajustar el tamaño aquí */
+    height: 180px;
+    border-radius: 50%; /* La hace circular */
+    object-fit: cover;
+    border: 2px solid #060501; /* Un borde dorado sutil */
+    margin-bottom: 20px;
+    padding: 5px;
+}
+
+/* Títulos */
+h1 {
+    font-family: 'Playfair Display', serif; /* Tipografía elegante para títulos */
+    font-size: 3rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+    color: #1a1a1a;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    border-bottom: 1px solid #382b03;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-top: 40px;
+}
+
+/* Navegación e Hipervínculos */
+.navigation {
+    text-align: center;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.navigation a, .links-grid a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 15px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover, .links-grid a:hover {
+    color: #fbe1f4; /* Cambio a dorado al pasar el mouse */
+}
+
+/* Listas y Párrafos */
+ol {
+    padding-left: 20px;
+}
+
+ol li {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.about-me p {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Sección de Redes Sociales */
+.social-links {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #fcf8fb;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+}
+
+.links-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+/* Estilos específicos para la Página de Habilidades */
+
+.page-title {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #1a1a1a;
+}
+
+/* Diseño de la Tabla */
+.skills-table {
+    width: 100%;
+    border-collapse: collapse; /* Elimina el espacio entre bordes */
+    margin-top: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* Sombra muy suave */
+}
+
+.skills-table th {
+    background-color: #f5b5cc;
+    color: #101010; /* Texto dorado para los encabezados */
+    text-align: left;
+    padding: 15px;
+    font-family: 'Playfair Display', serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.8rem;
+}
+
+.skills-table td {
+    padding: 20px 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+/* Formato Especial para resaltar la Habilidad */
+.skill-name {
+    font-weight: 600;
+    color: #f9b0e3;
+    background-color: #fffcfc;
+    border-left: 4px solid #f7f7f6; /* Línea lateral dorada para resaltar */
+}
+
+/* Estilo para el nivel (última columna) */
+.skills-table td:last-child {
+    font-style: italic;
+    font-weight: 300;
+    color: #888;
+}
+
+/* Hover para las filas */
+.skills-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* --- ESTILOS PÁGINA 3 (INTERESES) --- */
+
+.interests-section {
+    margin-bottom: 40px;
+}
+
+.custom-list {
+    list-style: none; /* Quitamos los puntos por defecto */
+    padding: 0;
+}
+
+.custom-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+    position: relative;
+    padding-left: 25px;
+}
+
+/* Viñeta personalizada (un pequeño cuadrado dorado) */
+.custom-list li::before {
+    content: "■";
+    color: #f4aee5;
+    position: absolute;
+    left: 0;
+    font-size: 0.8rem;
+}
+
+/* Caja del enlace externo */
+.external-link-box {
+    background-color: #f9f9f9;
+    padding: 30px;
+    border: 1px solid #eee;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn-link {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #1a1a1a;
+    color: #fff !important;
+    text-decoration: none;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: background 0.3s;
+}
+
+.btn-link:hover {
+    background-color: #f8a9ed;
+}
+
+/* Contenedor del Video/Audio */
+.media-embed {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* Relación de aspecto 16:9 */
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: #000;
+    border: 5px solid #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* --- ESTILOS PÁGINA 3 (INTERESES) --- */
+
+.interests-section {
+    margin-bottom: 40px;
+}
+
+.custom-list {
+    list-style: none; /* Quitamos los puntos por defecto */
+    padding: 0;
+}
+
+.custom-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+    position: relative;
+    padding-left: 25px;
+}
+
+/* Viñeta personalizada (un pequeño cuadrado dorado) */
+.custom-list li::before {
+    content: "■";
+    color: #f7b7e3;
+    position: absolute;
+    left: 0;
+    font-size: 0.8rem;
+}
+
+/* Caja del enlace externo */
+.external-link-box {
+    background-color: #f9f9f9;
+    padding: 30px;
+    border: 1px solid #eee;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn-link {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #1a1a1a;
+    color: #fff !important;
+    text-decoration: none;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: background 0.3s;
+}
+
+.btn-link:hover {
+    background-color: #d4af37;
+}
+
+/* Contenedor del Video/Audio */
+.media-embed {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* Relación de aspecto 16:9 */
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: #000;
+    border: 5px solid #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* --- ESTILOS PÁGINA 4 (CONTACTO) --- */
+
+.contact-intro {
+    text-align: center;
+    margin-bottom: 40px;
+    font-style: italic;
+    color: #666;
+}
+
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #f0f0f0; /* Un borde casi invisible */
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    color: #1a1a1a;
+    letter-spacing: 1px;
+}
+
+/* Estilo para las cajas de texto (Inputs y Textarea) */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px 0; /* Padding solo arriba y abajo */
+    border: none;
+    border-bottom: 1px solid #ccc; /* Solo la línea de abajo */
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    color: #333;
+    background: transparent;
+    transition: border-color 0.4s;
+    outline: none; /* Quita el borde azul feo al hacer clic */
+}
+
+/* Efecto al hacer clic en el cuadro de texto */
+input:focus,
+textarea:focus {
+    border-bottom: 1px solid #f6bae6; /* Cambia a dorado */
+}
+
+/* Botón de envío */
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    background-color: #1a1a1a;
+    color: #fff;
+    border: none;
+    font-family: 'Inter', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background-color: #f8aad6; /* Cambia a dorado al pasar el mouse */
+    letter-spacing: 4px; /* Un pequeño efecto de expansión */
+}
+
+/* --- ESTILO PARA EL REPRODUCTOR DE AUDIO --- */
+
+.audio-container {
+    margin-top: 40px;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #f0f0f0;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.audio-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+}
+
+/* Estilo para que el reproductor sea más largo y limpio */
+.custom-audio {
+    width: 100%;
+    max-width: 500px;
+    height: 40px;
+}
